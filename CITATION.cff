@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "RGB Vegetation Indices Analyzer"
+version: "1.0.0"
+date-released: "2026-12-31"
+authors:
+  - family-names: "Elazab"
+    given-names: "Abdelhalim"
+    affiliation: "University of Concepción"
+url: "https://github.com/elazabemah-commits/RGB-Vegetation-Indices-Analyzer"
