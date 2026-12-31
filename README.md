@@ -98,7 +98,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 If you use this tool in your research, please cite appropriately and acknowledge the developer:
 
-> Elazab, A. (2026). RGB Vegetation Indices Analyzer [Computer software]. University of Concepción. https://github.com/elazabemah-commits/RGB-Vegetation-Indices-Analyzer.
+> Elazab, A. (2026). RGB Vegetation Indices Analyzer (Version 1.0.0) [Computer software]. GitHub. https://github.com/elazabemah-commits/RGB-Vegetation-Indices-Analyzer
 
 ---
 
